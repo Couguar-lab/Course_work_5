@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-delete-this-directory.txt
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.manifest
+*.spec
+
+# Virtual Environment
+venv*/
+ENV*/
+env*/
+.env
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Celery
+celerybeat-schedule
+celeryd.pid
+
+# Migrations (исключаем из flake8, но не из git)
+# migrations/  # НЕ добавляем эту строку, миграции должны быть в git!
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+
+# Redis dump (если будет)
+dump.rdb
